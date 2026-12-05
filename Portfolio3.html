@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hifsa Rahman - Portfolio</title>
+  <link rel="stylesheet" href="Portfolio 2 style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  
+  <header id="home">
+    <nav>
+      <h2 class="logo">Hifsa<span>Rahman</span></h2>
+      
+      <!-- 1. Responsive Navbar: Added menu button + id -->
+      <div class="menu-btn" id="menuBtn"><i class="fas fa-bars"></i></div>
+      <ul id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <button id="themeBtn" title="Toggle Dark Mode"><i class="fas fa-moon"></i></button>
+        <a href="https://linkedin.com/in/Hifsa-Rahman" target="_blank" class="linkedin-btn">
+          <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+      </div>
+    </nav>
+    
+    <div class="hero fade-in">
+      <h1>Hi, I'm <span>Hifsa Rahman</span></h1>
+      <p>Web Developer | Designer | Student</p>
+      <p class="tagline">Creating beautiful & responsive websites for modern businesses</p>
+      <div class="btn-group">
+        <button id="hireBtn"><i class="fas fa-briefcase"></i> Hire Me</button>
+        <a href="Hifsa Rahman CV.pdf" download id="cvBtn" class="btn-link"><i class="fas fa-download"></i> Download CV</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2 class="fade-in">About Me</h2>
+    <div class="about-content fade-in">
+      <img src="Hifsa Rahman photo.png" alt="Hifsa Rahman" width="300">
+      <div class="about-text">
+        <h3>I am Hifsa Rahman, a passionate Web Developer & Designer</h3>
+        <p>I am currently a student with strong interest in frontend development and UI/UX design. 
+        I love turning ideas into beautiful, functional websites using HTML, CSS, and JavaScript.</p>
+        <p>My goal is to help startups and small businesses build their online presence with clean, 
+        modern, and responsive websites. I am hardworking, creative, and always eager to learn new technologies.</p>
+        <p><i class="fas fa-graduation-cap"></i> Studying Computer Science | <i class="fas fa-map-marker-alt"></i> Pakistan</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2 class="fade-in">My Skills</h2>
+    <div class="skill-box fade-in">
+      <div class="skill">HTML5 - 95%</div>
+      <div class="skill">CSS3 - 90%</div>
+      <div class="skill">JavaScript - 85%</div>
+      <div class="skill">Responsive Design - 90%</div>
+      <div class="skill">Graphics Designing - 80%</div>
+      <div class="skill">Python - 75%</div>
+      <div class="skill">SQL - 70%</div>
+      <div class="skill">MS Office - 100%</div>
+      <div class="skill">C++ - 90%</div>
+    </div>
+  </section>
+
+  <!-- 2. PROJECTS GALLERY - Enhanced for Task -->
+  <section id="projects">
+    <h2 class="fade-in">My Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Portfolio Website">
+        <h3>Interactive Portfolio</h3>
+        <p>Responsive portfolio with Dark/Light mode and JS form validation.</p>
+        <a href="#" class="btn-small">View Project</a>
+      </div>
+      <div class="project-card">
+        <img src="Flower Website project.png" alt="Flower Website">
+        <h3>Flowers Website</h3>
+        <p>Flower Website for mini small business using only HTML & CSS.</p>
+        <a href="#" class="btn-small">View Project</a>
+      </div>
+      <div class="project-card">
+        <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b" alt="To-Do App">
+        <h3>To-Do List App</h3>
+        <p>JavaScript based task manager with add, delete features.</p>
+        <a href="#" class="btn-small">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!--Certificates-->
+  <section id="certificates">
+    <h2 class="fade-in">My Certificates</h2>
+    <div class="certificate fade-in">Graphics Designing</div>
+    <div class="certificate fade-in">Artificial Intelligence</div>
+    <div class="certificate fade-in">DG Skill(Freelancing)</div>
+    <div class="certificate fade-in">English Language</div>
+    <div class="certificate fade-in">AI in Education (From Alison.com)</div>
+    <div class="certificate fade-in">Agentic AI</div>
+    <div class="certificate fade-in">Banking Crash Course</div>
+  </section>
+
+  <!-- 3. Contact Section with Improved Form Validation -->
+  <section id="contact">
+    <h2 class="fade-in">Contact Me</h2>
+    <div class="contact-wrapper fade-in">
+      <div class="contact-info">
+        <p><i class="fas fa-envelope"></i> hifsarahman1980ai@gmail.com</p>
+        <p><i class="fas fa-phone"></i> +92 3199087294</p>
+        <p><i class="fab fa-linkedin"></i> <a href="https://linkedin.com/in/Hifsa-Rahman" target="_blank">linkedin.com/in/Hifsa-Rahman</a></p>
+      </div>
+      
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name">
+        <small class="error" id="nameError"></small>
+
+        <input type="email" id="email" placeholder="Your Email">
+        <small class="error" id="emailError"></small>
+
+        <textarea id="msg" placeholder="Your Message" rows="4"></textarea>
+        <small class="error" id="msgError"></small>
+
+        <button id="msgBtn" type="submit"><i class="fas fa-paper-plane"></i> Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Hifsa Rahman | Connect with me on 
+      <a href="https://linkedin.com/in/Hifsa-Rahman" target="_blank">LinkedIn</a>
+    </p>
+  </footer>
+
+  <script src="script 2.js"></script>
+</body>
+</html>
